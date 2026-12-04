@@ -24,3 +24,8 @@ An intelligent, conversational appointment scheduling assistant built with **n8n
 2. Create a Google Sheet with columns: `name`, `age`, `gender`, `mobile`, `time`, `status`.
 3. Connect your **Telegram Bot**, **Google Gemini**, and **Google Sheets** credentials.
 4. Activate the workflow and start chatting with your Telegram bot.
+
+### 👨‍💻 Built By
+**MD SHAHABUDDIN**  
+*AI Automation & Custom AI Agent Specialist*  
+[GitHub](https://github.com/shahabuddinmd) | [LinkedIn](https://www.linkedin.com/in/shahabuddin-md)
